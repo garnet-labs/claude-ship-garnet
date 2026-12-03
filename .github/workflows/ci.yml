@@ -1,10 +1,10 @@
 # garnet-runtime-review: installed by a coding agent (devin-plugin)
-name: CI
+name: Build
 on:
   push:
-    branches: [main, exhibit/playwright, exhibit/build-canary]
+    branches: [demo/claude-ship]
   pull_request:
-    branches: [main, exhibit/playwright, exhibit/build-canary]
+    branches: [demo/claude-ship]
     types: [opened, synchronize, reopened]
 
 permissions: {}
